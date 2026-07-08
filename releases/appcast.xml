@@ -3,6 +3,18 @@
     <channel>
         <title>Framelingo</title>
         <item>
+            <title>2.0</title>
+            <pubDate>Wed, 08 Jul 2026 21:48:18 +0300</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.6</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://raw.githubusercontent.com/iosdevsx/Framelingo-releases/main/releases/Framelingo-2.0-b3.zip" length="13393609" type="application/octet-stream" sparkle:edSignature="u6/hDUenLVhEgomSJGSQXzsFkDDFSxNzZDjDfFHsafKCA/JluSIGJyedViHZ0t5ByiW6/03enNxYqCklLtnfAQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://raw.githubusercontent.com/iosdevsx/Framelingo-releases/main/releases/Framelingo3-2.delta" sparkle:deltaFrom="2" length="376374" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="nPqODkcoC8W5teO1CyP+Jj7ZSLyMer5YMe8sm9kzDmtWhEDGfhRNXShKg0w85J/IIMoBNT0BOr14gV1xJRlWCQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.1</title>
             <pubDate>Wed, 08 Jul 2026 09:49:51 +0300</pubDate>
             <sparkle:version>2</sparkle:version>
