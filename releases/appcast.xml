@@ -3,6 +3,19 @@
     <channel>
         <title>Framelingo</title>
         <item>
+            <title>2.0.1</title>
+            <pubDate>Thu, 09 Jul 2026 08:10:11 +0300</pubDate>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>2.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.6</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://raw.githubusercontent.com/iosdevsx/Framelingo-releases/main/releases/Framelingo-2.0.1-b4.zip" length="13400753" type="application/octet-stream" sparkle:edSignature="O8YwKbsiNHppCSf5NaSV8VUJ0fQr7VR/8As1ALrAXAwEMmfOS0PRcXg9E6DQEIPOy8/MbApeDXh+Wz3TBECUBQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://raw.githubusercontent.com/iosdevsx/Framelingo-releases/main/releases/Framelingo4-3.delta" sparkle:deltaFrom="3" length="256974" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="uFsW3ejuWxbyMQvlO/uLU88eu45+WqQzR5OWWU5886ZZa0IShHYnRF9rEaxYisnhl3WLpEG7FxBj9f76qvYoBQ=="/>
+                <enclosure url="https://raw.githubusercontent.com/iosdevsx/Framelingo-releases/main/releases/Framelingo4-2.delta" sparkle:deltaFrom="2" length="388698" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Qb83Z3UbBo+NNOWQSfOsvafeyR5tn4qx3rXdAQu/izOiOmfGHWoX0Tr1OGwZvpF4oJbu/0wbXpevVRygp2uEDw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>2.0</title>
             <pubDate>Wed, 08 Jul 2026 21:48:18 +0300</pubDate>
             <sparkle:version>3</sparkle:version>
